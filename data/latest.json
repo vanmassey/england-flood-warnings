@@ -1,4 +1,65 @@
 {
   "source": "https://environment.data.gov.uk/flood-monitoring/id/floods",
-  "warnings": []
+  "warnings": [
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/052WATCSTHUN",
+      "description": "Hunstanton coast in Norfolk",
+      "message": "High tides, strong winds and large waves tomorrow morning may lead to flooding. \nFlooding is possible from 06:45am to 08:45am on Friday 11th December 2026. \nLocations most affected will be low lying land and roads near rivers or on the coast, with spray being seen on the seafront paths. Flood gates in the area will be closed by the Local Authority which will make access difficult. Please take notice of the Flood Sign at the top of South Beach Road. The detailed forecast is for a peak level at Kings Lynn of 3.29mAODN at 07:45am, on Friday 11th December, Wind Force 6, North Westerly. \nWe are closely monitoring the situation . \nAvoid beaches and coastal promenades, which may be flooded.  \nThis message will be updated by 9:45AM on Friday 11 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-10T11:59:40",
+      "updated": "2026-12-10T11:59:00",
+      "area": "052WATCSTHUN",
+      "county": "Norfolk",
+      "river_or_sea": "North Sea"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/054WATBT1",
+      "description": "The tidal Rivers Bure, Ant and Thurne",
+      "message": "Tide locking, where high tides restrict normal drainage of the river out to sea, over the next two days may lead to flooding. \nFlooding is possible from 12:30am tomorrow Friday 11th December until 1:30pm tomorrow afternoon. \nWe expect to see high water levels around Potter Heigham, Wroxham boat yards and Ferry Road in Horning. Levels can take several hours to peak. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 2:00PM on Friday 11 December or as the situation changes.\n\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-10T13:31:27",
+      "updated": "2026-12-10T13:31:00",
+      "area": "054WATBT1",
+      "county": "Norfolk",
+      "river_or_sea": "Bure, Ant, Thurne"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/054WATBT2",
+      "description": "The tidal River Yare from Thorpe St Andrew to Breydon Water",
+      "message": "Tide locking, where high tides restrict normal drainage of the river out to sea, over the next two days may lead to flooding. \nFlooding is possible from 12:00am tomorrow Friday 11th December until 1:30pm tomorrow afternoon. \nWe expect to see high water levels in Brundall and Reedham riverside areas. Levels can take several hours to peak. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 2:00PM on Friday 11 December or as the situation changes.\n\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-10T13:43:04",
+      "updated": "2026-12-10T13:43:00",
+      "area": "054WATBT2",
+      "county": "Norfolk",
+      "river_or_sea": "River Yare"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/054WATBT3",
+      "description": "The tidal River Waveney from Ellingham to Breydon Water",
+      "message": "Tide locking, where high tides restrict normal drainage of the river out to sea, overnight may lead to flooding. \nFlooding is possible from 8:45pm tonight Thursday 10th December until 10:45pm tonight. \nWe expect to see high water levels at Beccles Quay. Levels can take several hours to peak. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 10:00AM on Friday 11 December or as the situation changes.\n\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-10T13:50:37",
+      "updated": "2026-12-10T13:50:00",
+      "area": "054WATBT3",
+      "county": "Norfolk, Suffolk",
+      "river_or_sea": "Waveney"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/063WAT23West",
+      "description": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
+      "message": "High tides overnight may lead to flooding. \nFlooding is possible from 02:00 AM to 04:00 AM on 11/12/2026. \nThe forecast high tide at Richmond is 4.60 mAOD at 03:00 AM on Friday 11th December.\n\nLocations most affected will be Putney Embankment (SW15), Chiswick Mall and Strand on the Green (W4), Thames Bank at Mortlake (SW14), Ranelagh Drive (TW1), Friars Lane and Water Lane (TW9), Riverside and The Embankment at Twickenham, and the Towpath below Teddington Lock. Flooding of properties is not expected.\n\nAstronomical tide levels are falling. The river flow at Teddington Weir is 27 cubic metres per second and is rising. We anticipate the flows to rise slowly for the next few days. \nWe are closely monitoring the situation . \nAvoid low lying roads near rivers, which may be flooded.   \nThis message will be updated by 9:00AM on Friday 11 December or as the situation changes.\n\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-10T17:40:14",
+      "updated": "2026-12-10T17:40:00",
+      "area": "063WAT23West",
+      "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
+      "river_or_sea": "River Thames"
+    }
+  ]
 }
