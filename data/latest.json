@@ -1,4 +1,17 @@
 {
   "source": "https://environment.data.gov.uk/flood-monitoring/id/floods",
-  "warnings": []
+  "warnings": [
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/031WAF114",
+      "description": "Severn Vyrnwy confluence",
+      "message": "Rising river levels overnight may lead to flooding.\nFlooding is possible on Wednesday 16 December .\nFlooding may affect low lying land and roads adjacent to the river from the Welsh border at Llawnt to Shrawardine near Shrewsbury. Other locations that may be affected include Llanymynech, Maesbrook and Melverley. Roads between Maesbrook, Melverley and Pentre start to flood.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water. \nThis message will be updated by 11:00AM on Wednesday 16 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-15T16:06:22",
+      "updated": "2026-12-15T16:06:00",
+      "area": "031WAF114",
+      "county": "Shropshire",
+      "river_or_sea": "River Severn, River Vyrnwy"
+    }
+  ]
 }
