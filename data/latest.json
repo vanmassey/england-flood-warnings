@@ -2,6 +2,18 @@
   "source": "https://environment.data.gov.uk/flood-monitoring/id/floods",
   "warnings": [
     {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFDU",
+      "description": "Rivers Duddon, Crake and Mill Beck",
+      "message": "Rising river levels overnight may lead to flooding.\nFlooding is possible on Friday 18 December from 1:30 AM.\nLocations most affected will be low lying land and roads near the rivers Duddon, Crake, Mill Beck and other watercourses from Coniston to Barrow-in-Furness including low lying areas around Ulpha, Duddon Bridge, Broughton in Furness, Kirkby-in-Furness, Dalton in Furness and Ulverston.\nWe are monitoring rainfall and river levels .\nTake care and avoid walking, cycling or driving through flood water. \nThis message will be updated by 10:00AM on Friday 18 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-17T16:11:32",
+      "updated": "2026-12-17T16:11:00",
+      "area": "011WAFDU",
+      "county": "Cumberland, Westmorland and Furness",
+      "river_or_sea": "River Duddon, River Crake, Mill Beck"
+    },
+    {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFDW",
       "description": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
       "message": "High lake levels over the next few days may cause flooding. While lake levels are beginning to fall, further rainfall over the next few days may slow this. Locations most affected will be low lying land and roads near the Upper Derwent from Seathwaite to Derwent Water. We are continuing to monitor rainfall, river and lake levels, rain is expected over the next few days but we are not expecting to issue the flood warning. Take care and avoid walking, cycling or driving through flood water. This message will be updated by 10:00AM on Friday 18 December or as the situation changes.\n",
@@ -12,6 +24,54 @@
       "area": "011WAFDW",
       "county": "Cumberland",
       "river_or_sea": "Derwent, Stonethwaite Beck"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/112WAFTMBA",
+      "description": "Mid Bristol Avon area",
+      "message": "High river levels tomorrow morning may lead to flooding.\nFlooding is possible from the morning of Friday 18 December .\nAreas most at risk include low lying land and roads between Melksham and Bathford. The flood gates at Holt Road may be closed.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 10:00AM on Friday 18 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-17T18:13:39",
+      "updated": "2026-12-17T18:13:00",
+      "area": "112WAFTMBA",
+      "county": "Bath and North East Somerset, Wiltshire",
+      "river_or_sea": "Bristol River Avon"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/112WAFTUBA",
+      "description": "Upper Bristol Avon area",
+      "message": "High river levels tomorrow morning may lead to flooding.\nFlooding is possible from the morning of Friday 18 December \nAreas most at risk include low lying areas in Tetbury, Badminton, Brook End at Luckington, Corsham, Lacock and the road at Reybridge.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 10:00AM on Friday 18 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-17T18:04:52",
+      "updated": "2026-12-17T18:04:00",
+      "area": "112WAFTUBA",
+      "county": "Gloucestershire, South Gloucestershire, Wiltshire",
+      "river_or_sea": "Bristol River Avon"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/113WACT1B",
+      "description": "South Devon coast from Start Point to Dawlish Warren",
+      "message": "High tides, strong winds and large waves overnight may lead to flooding. \nFlooding is possible 3 hours either side of high tide on Thursday evening. \nAreas particularly at risk include Torbay, Teignmouth, Beesands, Torcross, Slapton and Dawlish.\n\nThe high tide at Teignmouth on Thursday is at 11:30PM, times of high water will vary along the coast.  Forecast total high tide level is 1.4mAOD, which is 0.5 metres above tide table level.  Force 5 SW winds and offshore wave heights of 3m are forecast over the high tide.\n\nCoastal conditions should ease for Friday morning's high tide. \nWe are closely monitoring the situation . \nExposed coastal areas may be hazardous due to strong winds and large waves.   \nThis message will be updated by 5:00PM on Friday 18 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-17T15:53:36",
+      "updated": "2026-12-17T15:53:00",
+      "area": "113WACT1B",
+      "county": "Devon, Torbay",
+      "river_or_sea": "South Devon Coast"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/122WAC954",
+      "description": "North Sea coast at Bridlington",
+      "message": "High tides, strong winds and large waves overnight may lead to flooding. \nFlooding is possible 22:30 on 17/12/2026 to 03:45 on 18/12/2026. \nLocations most affected will be coastal roads and footpaths on The North Sea coast from Bridlington to Barmston.  Large waves and strong onshore winds are expected to persist over the next few days meaning this alert is likely to be issued for subsequent tides. \nWe are closely monitoring the situation . \nAvoid beaches and coastal promenades, which may be flooded.   \nThis message will be updated by 9:00AM on Friday 18 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-17T17:23:35",
+      "updated": "2026-12-17T17:23:00",
+      "area": "122WAC954",
+      "county": "East Riding of Yorkshire",
+      "river_or_sea": "North Sea"
     }
   ]
 }
