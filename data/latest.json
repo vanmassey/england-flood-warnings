@@ -110,6 +110,18 @@
       "river_or_sea": "Bristol River Avon"
     },
     {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/113FWF2J3A",
+      "description": "River Yarty from Yarcombe to Axminster",
+      "message": "High river levels are expected to cause flooding this morning. \nFlooding is expected from the early hours of Saturday 19 December . \nRiverside properties and low lying areas will start to flood from around 3:00am on Saturday. Minor roads and fords near to and across the river are likely to become impassable. \nWe are monitoring rainfall and river levels . \nActivate any flood protection products you may have.   \nThis message will be updated by 1:00PM on Saturday 19 December or as the situation changes. \n",
+      "severity": "Flood warning",
+      "severity_level": 2,
+      "raised": "2026-12-19T03:06:00",
+      "updated": "2026-12-19T03:05:00",
+      "area": "113FWF2J3A",
+      "county": "Devon",
+      "river_or_sea": "River Yarty"
+    },
+    {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/113WABTW02",
       "description": "Lower Torridge area",
       "message": "Forecast high river levels overnight may lead to flooding.\nFlooding is possible from the early hours of Saturday 19 December .\nCatchments are wet and we expect river levels to remain high on Saturday. This may cause flooding to low lying land and roads near rivers. Further showers are forecast throughout Saturday and Sunday. Another band of frontal rain is expected on Monday morning.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 1:00PM on Saturday 19 December or as the situation changes.\n",
