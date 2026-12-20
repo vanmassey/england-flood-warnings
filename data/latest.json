@@ -110,6 +110,18 @@
       "river_or_sea": "River Rother"
     },
     {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF43Ravnsbrn",
+      "description": "Ravensbourne area in the London Boroughs of Lewisham, Bromley, Greenwich and Croydon",
+      "message": "High river levels overnight may lead to flooding.\nFlooding is possible on Sunday 20 December from the early hours of Sunday morning.\nLocations most affected will be low lying land and roads near rivers.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 9:00AM on Sunday 20 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-19T22:58:02",
+      "updated": "2026-12-19T22:58:00",
+      "area": "064WAF43Ravnsbrn",
+      "county": "Bromley, Croydon, Greater London, Greenwich, Lewisham",
+      "river_or_sea": "River Ravensbourne"
+    },
+    {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF6UpStour",
       "description": "Upper River Stour",
       "message": "Rising river levels this evening may lead to flooding.\nFlooding is possible on Saturday 19 December into the morning of Sunday 20th December\nLocations most affected will be low lying land and roads near rivers, particularly on the River East Stour around Mersham, Stone Cross, along Aylesford Stream in Willesborough; along the River Great Stour and the River East Stour in and around Ashford, and around Great Chart and Singleton. We do not expect property flooding at this stage.\nWe are closely monitoring the situation \nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 9:00AM on Sunday 20 December or as the situation changes.\n",
