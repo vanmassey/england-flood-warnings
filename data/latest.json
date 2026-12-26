@@ -14,42 +14,6 @@
       "river_or_sea": "Derwentwater"
     },
     {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WACN1",
-      "description": "Coast from Gretna to Silloth",
-      "message": "High tides today may lead to flooding. \nFlooding is possible from 11.00am to 15.00pm on Saturday 26th December. \nFlooding is possible for low lying land and roads along the coastline from Gretna to Silloth including Port Carlisle and Angerton.\nLocations most affected will be coastal roads and footpaths. \nWe are closing flood gates . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 3:30PM on Saturday 26 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-26T08:31:34",
-      "updated": "2026-12-26T08:31:00",
-      "area": "011WACN1",
-      "county": "Cumberland",
-      "river_or_sea": "Irish Sea"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WACN5",
-      "description": "Coast at Barrow in Furness",
-      "message": "High tides today may lead to flooding. \nFlooding is possible from 10:30 to 14:30 on Saturday 26th December. \nLocations most affected will be coastal roads and footpaths along the coastline at Barrow in Furness \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 4:00PM on Saturday 26 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-26T08:29:07",
-      "updated": "2026-12-26T08:29:00",
-      "area": "011WACN5",
-      "county": "Westmorland and Furness",
-      "river_or_sea": "Irish Sea"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WACN6",
-      "description": "Coast at North Morecambe Bay",
-      "message": "High tides today may lead to flooding. \nFlooding is possible from 10.30am to 14.30pm on Saturday 26th December.. \nFlooding is possible along the coast at North Morecambe Bay from Roosebeck to Carnforth including low lying areas around Ulverston, Greenodd, Haverthwaite, Flookburgh, Grange-over-Sands, Levens, Milnthorpe, Sandside, Arnside and Silverdale.\nLocations most affected will be coastal roads and footpaths. \nWe are closing flood gates . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 3:30PM on Saturday 26 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-26T08:30:22",
-      "updated": "2026-12-26T08:30:00",
-      "area": "011WACN6",
-      "county": "Lancashire, Westmorland and Furness",
-      "river_or_sea": "Irish Sea"
-    },
-    {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFBR",
       "description": "Rivers Brathay, Rothay and Winster",
       "message": "High river levels today may lead to flooding.\nFlooding is possible on Saturday 26 December .\nLocations most affected will be low lying land and roads near Rivers Brathay, Rothay, Winster and other watercourses from Grasmere to Grange-over-Sands including low lying areas around Ambleside, Skelwith Bridge, Windermere, Hawkshead, Newby Bridge, Backbarrow, Cark and Cartmel.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 5:00PM on Saturday 26 December or as the situation changes.\n",
@@ -74,18 +38,6 @@
       "river_or_sea": "River Cocker, River Marron, River Derwent"
     },
     {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFDU",
-      "description": "Rivers Duddon, Crake and Mill Beck",
-      "message": "High river levels today may lead to flooding.\nFlooding is possible on Saturday 26 December .\nFlooding is possible from the rivers Duddon, Crake, Mill Beck and other watercourses from Coniston to Barrow-in-Furness including low lying areas around Ulpha, Duddon Bridge, Broughton in Furness, Kirkby-in-Furness, Dalton in Furness and Ulverston. Locations most affected will be low lying land and roads near rivers.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 10:00AM on Sunday 27 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-26T12:38:29",
-      "updated": "2026-12-26T12:38:00",
-      "area": "011WAFDU",
-      "county": "Cumberland, Westmorland and Furness",
-      "river_or_sea": "River Duddon, River Crake, Mill Beck"
-    },
-    {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFDW",
       "description": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
       "message": "Derwent Water and river levels continue to rise following recent rainfall. river levels today may lead to flooding of low lying land and roads.\n\nFlooding is possible today, 26 December 2026.\n\nLocations affected include the Upper Derwent from Seathwaite to Derwent Water.\n\nLocations most affected will be low lying land and roads near rivers.\n\nWe are closely monitoring the situation .\n\nTake care and avoid walking, cycling or driving through flood water.\n\nThis message will be updated by 10:00AM on Sunday 27 December or as the situation changes.\n",
@@ -98,42 +50,6 @@
       "river_or_sea": "Derwent, Stonethwaite Beck"
     },
     {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFED",
-      "description": "Rivers Ehen, Calder, Irt and Esk",
-      "message": "Rising river levels today may lead to flooding.\nFlooding is possible on Saturday 26 December .\nLocations affected include rivers Ehen, Calder, Irt, Esk and other watercourses from Harrington to Annaside including low lying areas around Whitehaven, Cleator Moor, Egremont, Gosforth, Eskdale and Bootle. Areas most affected will be low lying land and roads near rivers.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water. \nThis message will be updated by 10:00AM on Sunday 27 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-26T10:11:17",
-      "updated": "2026-12-26T10:11:00",
-      "area": "011WAFED",
-      "county": "Cumberland",
-      "river_or_sea": "River Ehen, Rive Calder, River Irt, River Esk"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFKB",
-      "description": "Rivers Kent and Bela",
-      "message": "High river levels today may lead to flooding.\nFlooding is possible on Saturday 26 December .\nFlooding is possible for the rivers Kent, Bela and other watercourses, from Kentmere to Silverdale including low lying areas around Staveley, Burneside, Kendal, Milnthorpe and Beetham. Locations most affected will be low lying land and roads near rivers.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 10:00AM on Sunday 27 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-26T11:31:37",
-      "updated": "2026-12-26T11:31:00",
-      "area": "011WAFKB",
-      "county": "Lancashire, Westmorland and Furness",
-      "river_or_sea": "River Kent, River Bela"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFLO",
-      "description": "Rivers Lowther and Eamont",
-      "message": "Rising river levels today may lead to flooding.\nFlooding is possible on Saturday 26 December .\nFlooding is possible due to rising river levels affecting the rivers Eamont and Lowther to their confluence with the River Eden at Langwathby. Locations most affected will be low lying land and roads near rivers.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 10:00AM on Sunday 27 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-26T10:55:12",
-      "updated": "2026-12-26T10:55:00",
-      "area": "011WAFLO",
-      "county": "Westmorland and Furness",
-      "river_or_sea": "River Lowther, River Eamont"
-    },
-    {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFWE",
       "description": "Rivers Wampool and Ellen",
       "message": "High river levels today may lead to flooding.\nFlooding is possible on Saturday 26 December .\nFlooding is possible from the rivers Wampool, Ellen and other watercourses from Dalston to Maryport including low lying areas around Wigton, Abbeytown, Silloth, Allonby, Aspatria and Dearham.  Locations most affected will be low lying land and roads near rivers.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 10:00AM on Sunday 27 December or as the situation changes.\n",
@@ -144,30 +60,6 @@
       "area": "011WAFWE",
       "county": "Cumberland",
       "river_or_sea": "River Wampool, River Ellen"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/012WACHC",
-      "description": "Coast from Heysham to Cockerham",
-      "message": "High tides today may lead to flooding. \nFlooding is possible from 1030 to 1430 on 26/12/2026 \nLocations most affected will be coastal roads and footpaths. It will also be windy. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 4:00PM on Saturday 26 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-26T09:45:17",
-      "updated": "2026-12-26T09:45:00",
-      "area": "012WACHC",
-      "county": "Lancashire",
-      "river_or_sea": "Irish Sea"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/012WATWE",
-      "description": "Wyre estuary from Fleetwood and Knott End to Little Eccleston",
-      "message": "High tides today may lead to flooding. \nFlooding is possible from 1030 to 1430 on 26/12/2026 \nLocations most affected will be coastal roads and footpaths. It will also be windy. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 4:00PM on Saturday 26 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-26T09:47:28",
-      "updated": "2026-12-26T09:47:00",
-      "area": "012WATWE",
-      "county": "Lancashire",
-      "river_or_sea": "Wyre Estuary"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/013FWTTCH3",
@@ -278,52 +170,76 @@
       "river_or_sea": "Bure, Ant, Thurne"
     },
     {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/065FWC1602",
-      "description": "South Hayling and South Eastoke seafront",
-      "message": "High tides are expected to cause flooding over the next two days.\nFlooding is expected for 2 hours either side of Saturday morning tide 26/12/2026 and Saturday afternoon tide 26/12/2026.  \nSaturday morning's tide at 00:25 26/12/2026, weather increases tide table values by 0.03m. Total forecast tide is 4.97 metres Chart Datum (2.24 mAOD) at Portsmouth. South Westerly Force 4 wind. South Hayling beach (towards Eastoke) was affected by previous high tides. Water could push further up beach than normal. Property at Eastoke corner, near nature reserve, at Southwood Road may flood. Overtopping of splash walls along beach front may flood gardens. Beach huts at West Beach, near Inn on the beach may be affected. Saturday afternoon's tide 12:38 26/12/26 is forecast 3cm higher (2.27 mAOD).\nWe are liaising with emergency services and local authorities .\nActivate any flood protection products you may have. Avoid South Hayling seafront. Shingle can be thrown by wind and waves.\nThis message will be updated by 6:00PM on Saturday 26 December or as the situation changes.\n",
-      "severity": "Flood warning",
-      "severity_level": 2,
-      "raised": "2026-12-25T16:30:28",
-      "updated": "2026-12-25T16:30:00",
-      "area": "065FWC1602",
-      "county": "Hampshire",
-      "river_or_sea": "Langstone Harbour, The Solent"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/112WATAVN1",
-      "description": "Tidal River Avon at Bristol, Pill and Shirehampton",
-      "message": "High tides tomorrow morning may lead to flooding. \nFlooding is possible from 07:00 to 10:00 on 26/12/26. \nLocations most affected will be low lying land and roads near rivers or on the coast. The detailed tidal forecast for those who use it is for a peak level at Avonmouth Portbury of 7.36 mAODN at 08:30 26/12/26, which is 0.22 m above tide tables, with southernly force 5 winds. (mAODN is height above average sea level.) \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 3:00PM on Saturday 26 December or as the situation changes.\n\n",
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAC1ShepSwale",
+      "description": "Isle of Sheppey and coast from Kemsley to Seasalter",
+      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 14:15 to 15:15 on 27 December 2026. \nLocations most affected will be coastal roads and footpaths, especially around Front Brents, Faversham.  The tide of Monday afternoon is also currently expected to exceed Flood Alert levels. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Sunday 27 December or as the situation changes.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-25T14:49:01",
-      "updated": "2026-12-25T14:49:00",
-      "area": "112WATAVN1",
-      "county": "City of Bristol, North Somerset, South Gloucestershire",
-      "river_or_sea": "River Avon"
+      "raised": "2026-12-26T17:09:34",
+      "updated": "2026-12-26T17:09:00",
+      "area": "064WAC1ShepSwale",
+      "county": "Kent",
+      "river_or_sea": "English Channel, The Swale"
     },
     {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/121WAF907",
-      "description": "River Rede",
-      "message": "Rising river levels this afternoon may lead to flooding.\nFlooding is possible on Saturday 26 December .\nLocations most affected will be low lying land and roads near rivers, particularly at Otterburn Mill.\nWe are closely monitoring the situation .\nAvoid using low lying footpaths and any bridges near local watercourses.  \nThis message will be updated by 9:00AM on Sunday 27 December or as the situation changes.\n",
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAC1WhitMar",
+      "description": "Coast from Whitstable to Margate",
+      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 14:15 to 15:15 on 27 December 2026. \nLocations most affected will be coastal roads and footpaths, particularly in Seasalter. The tide of Monday afternoon is also currently expected to exceed Flood Alert levels. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Sunday 27 December or as the situation changes.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-26T12:48:27",
-      "updated": "2026-12-26T12:48:00",
-      "area": "121WAF907",
-      "county": "Northumberland",
-      "river_or_sea": "River Rede"
+      "raised": "2026-12-26T17:09:04",
+      "updated": "2026-12-26T17:09:00",
+      "area": "064WAC1WhitMar",
+      "county": "Kent",
+      "river_or_sea": "North Sea"
     },
     {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/121WAF924",
-      "description": "Upper River Tees",
-      "message": "Rising river levels this afternoon may lead to flooding.\nFlooding is possible on Saturday 26 December .\nLocations most affected will be low lying land and roads near rivers, particularly at Middleton-in-Teesdale and Barnard Castle.\nWe are closely monitoring the situation .\nAvoid using low lying footpaths and any bridges near local watercourses.  \nThis message will be updated by 9:00AM on Sunday 27 December or as the situation changes.\n",
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAT1MedEst",
+      "description": "Tidal Medway, Medway estuary and Isle of Grain",
+      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 14:15 to 15:15 on 27 December 2026. \nLocations most affected will be coastal roads and footpaths, especially around Canal Road, Strood and in Upnor. The tide of Monday afternoon is also currently expected to exceed Flood Alert levels. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Sunday 27 December or as the situation changes.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-26T12:58:09",
-      "updated": "2026-12-26T12:58:00",
-      "area": "121WAF924",
-      "county": "County Durham, Darlington, North Yorkshire, Westmorland and Furness",
-      "river_or_sea": "River Tees"
+      "raised": "2026-12-26T17:08:22",
+      "updated": "2026-12-26T17:08:00",
+      "area": "064WAT1MedEst",
+      "county": "Kent, Medway",
+      "river_or_sea": "River Medway"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAT1ThamesEst",
+      "description": "Coast from Dartford to Allhallows",
+      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 14:15 to 15:15 on 27 December 2026. \nLocations most affected will be coastal roads and footpaths, especially around the Promenade in Gravesend. The tide of Monday afternoon is also currently expected to exceed Flood Alert levels. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Sunday 27 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-26T17:07:18",
+      "updated": "2026-12-26T17:07:00",
+      "area": "064WAT1ThamesEst",
+      "county": "Bexley, Greater London, Kent, Medway",
+      "river_or_sea": "River Thames"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/112WAFTMBA",
+      "description": "Mid Bristol Avon area",
+      "message": "Forecast high river levels throughout the evening may lead to flooding.\nFlooding is possible from overnight on Saturday 26 December .\nAreas most at risk include low lying land and roads between Melksham and Bathford. The flood gates at Holt Road may be closed.\nWe are monitoring rainfall and river levels .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 3:30PM on Sunday 27 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-26T15:42:56",
+      "updated": "2026-12-26T15:42:00",
+      "area": "112WAFTMBA",
+      "county": "Bath and North East Somerset, Wiltshire",
+      "river_or_sea": "Bristol River Avon"
+    },
+    {
+      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/112WAFTUBA",
+      "description": "Upper Bristol Avon area",
+      "message": "Forecast high river levels throughout the evening may lead to flooding.\nFlooding is possible from the evening of Saturday 26 December .\nAreas most at risk include low lying areas in Tetbury, Badminton, Brook End at Luckington, Corsham, Lacock and the road at Reybridge.\nWe are monitoring rainfall and river levels .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 3:30PM on Sunday 27 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severity_level": 3,
+      "raised": "2026-12-26T15:39:54",
+      "updated": "2026-12-26T15:39:00",
+      "area": "112WAFTUBA",
+      "county": "Gloucestershire, South Gloucestershire, Wiltshire",
+      "river_or_sea": "Bristol River Avon"
     }
   ]
 }
