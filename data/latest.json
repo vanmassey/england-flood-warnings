@@ -38,42 +38,6 @@
       "river_or_sea": "Derwent, Stonethwaite Beck"
     },
     {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/051WACDV4C",
-      "description": "The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries",
-      "message": "High tides and forecast weather conditions over the next two days may lead to flooding. \nFlooding is possible from 1:00pm to 3:00pm on Sunday 27th December. \nClacton Promenade, Lee-over-Sands and Brightlingsea sea front may see some wave overtopping and spray. The Strood at Mersea Island, Coast Road and car parks on the front at West Mersea, and the Hythe and Promenade at Maldon may be flooded. The detailed forecast is for a peak level at  Clacton of 2.96mAODN at 2:00pm, on Sunday 27th December, which is 0.65m above tide tables, Wind Force 5, westerly. The high tide tomorrow afternoon is expected to be slightly higher. \nWe are closing locks and flood gates and will continue to monitor the situation. \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 10:00AM on Monday 28 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-27T08:25:27",
-      "updated": "2026-12-27T08:25:00",
-      "area": "051WACDV4C",
-      "county": "Essex",
-      "river_or_sea": "North Sea"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/051WACDV4D",
-      "description": "The Essex coast from St Peters Flat to and including Shoeburyness and the Crouch and Roach estuaries",
-      "message": "High tides and forecast weather conditions over the next two days may lead to flooding. \nFlooding is possible from 1:00pm to 3:00pm on Sunday 27th December. \nTide levels will be high at Battlesbridge, and Hullbridge riversides. Creeksea Ferry Road onto Wallasea Island may be flooded. The detailed forecast is for a peak level at  Clacton of 2.96mAODN at 2:00pm, on Sunday 27th December, which is 0.65m above tide tables, Wind Force 5, westerly. The high tide tomorrow afternoon is expected to be slightly higher. \nWe are closing locks and flood gates and will continue to monitor the situation. \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 10:00AM on Monday 28 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-27T08:30:58",
-      "updated": "2026-12-27T08:30:00",
-      "area": "051WACDV4D",
-      "county": "Essex, Southend-on-Sea",
-      "river_or_sea": "River Crouch, River Roach, North Sea"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/051WACDV5B3a",
-      "description": "The Essex coast at Coalhouse Fort",
-      "message": "High tides and forecast weather conditions over the next two days may lead to flooding. \nFlooding is possible from 1:30pm to 3:30pm on Sunday 27th December. \nLocations most affected will be Coalhouse Fort and car park, and the low lying land between the fort and Coalhouse Point. The detailed forecast is for a peak level at  Southend of 3.49mAODN at 2:30pm, on Sunday 27th December, which is 0.36m above tide tables, Wind Force 4, westerly. The high tide tomorrow afternoon is expected to be slightly higher. \nWe are closing locks and flood gates and will continue to monitor the situation. \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 10:00AM on Monday 28 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-27T08:36:59",
-      "updated": "2026-12-27T08:36:00",
-      "area": "051WACDV5B3a",
-      "county": "Thurrock",
-      "river_or_sea": "Thames Estuary"
-    },
-    {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/052WATCSTHUN",
       "description": "Hunstanton coast in Norfolk",
       "message": "High tides, strong winds and large waves over the weekend may lead to flooding. \nFlooding is possible from 05:15am on Friday 25 December. \nLocations most affected will be low-lying land and roads on the coast, with spray being seen on the seafront paths. Flood gates in the area have been closed by the Local Authority, though access will be possible. Please take notice of the Flood Sign at the top of South Beach Road. The detailed forecast is for a peak level at King's Lynn of 3.65mAODN at 07:15am on Friday 25 December, which is 0.05m above tide tables, Wind Force 5, South-West. These tidal conditions are expected to continue until Monday 28 December. \nWe are closely monitoring the situation . \nExposed coastal areas may be hazardous due to strong winds and large waves.   \nThis message will be updated by 11:30AM on Monday 28 December or as the situation changes.\n\n",
@@ -84,42 +48,6 @@
       "area": "052WATCSTHUN",
       "county": "Norfolk",
       "river_or_sea": "North Sea"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/054FWCDV4A1",
-      "description": "Bawdsey Quay and Felixstowe Ferry",
-      "message": "High tides and forecast weather conditions are expected to cause flooding over the next two days. \nFlooding is expected from 12:00pm to 4:00pm on Sunday 27th December. \nLocations most affected will be Bawdsey Quay and in front of the flood defences at Felixstowe Ferry hamlet. The detailed forecast is for a peak level at  Harwich of 2.78mAODN at 2:00pm, on 27th December, which is 0.61m above tide tables, Wind Force 5, Westerly. \nWe are checking flood defences , closing floodgates and are closely monitoring the situation. \nAvoid coastal roads, footpaths and carparks, which may be flooded.   \nThis message will be updated by 7:00PM on Sunday 27 December or as the situation changes. \n",
-      "severity": "Flood warning",
-      "severity_level": 2,
-      "raised": "2026-12-27T08:18:32",
-      "updated": "2026-12-27T08:18:00",
-      "area": "054FWCDV4A1",
-      "county": "Suffolk",
-      "river_or_sea": "River Deben, North Sea"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/054WACDV4A",
-      "description": "The tidal Deben estuary",
-      "message": "High tides and forecast weather conditions over the next two days may lead to flooding. \nFlooding is possible from 1:00pm to 3:00pm on Sunday 27th December. \nTide levels will be high around the boat yard in Felixstowe Ferry hamlet at the end of Ferry Road, and along riverside areas in Woodbridge and Waldringfield, as well as in surrounding marshland. The detailed forecast is for a peak level at  Harwich of 2.78mAODN at 2:00pm, on Sunday 27th December, which is 0.61m above tide tables, Wind Force 5, westerly. The high tide tomorrow afternoon is expected to be slightly higher. \nWe are closing locks and flood gates and will continue to monitor the situation. \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 10:00AM on Monday 28 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-27T08:44:11",
-      "updated": "2026-12-27T08:44:00",
-      "area": "054WACDV4A",
-      "county": "Suffolk",
-      "river_or_sea": "River Deben, North Sea"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/054WACDV4B",
-      "description": "The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries",
-      "message": "High tides and forecast weather conditions over the next two days may lead to flooding. \nFlooding is possible from 1:00pm to 3:00pm on Sunday 27th December 2026. \nThe flood gates at Felixstowe seafront will be closed. The waterfront at Pin Mill, and The Strand at Wherstead under the Orwell Bridge may be flooded.  Water may be on the quay at Mistley. The detailed forecast is for a peak level at  Harwich of 2.78mAODN at 2:00pm, on Sunday 27th December, which is 0.61m above tide tables, Wind Force 5, westerly. The high tide tomorrow afternoon is expected to be slightly higher. \nWe are closing locks and flood gates and will continue to monitor the situation. \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 10:00AM on Monday 28 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-27T08:08:31",
-      "updated": "2026-12-27T08:08:00",
-      "area": "054WACDV4B",
-      "county": "Essex, Suffolk",
-      "river_or_sea": "North Sea, River Orwell, River Deben"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/054WATBT1",
@@ -136,11 +64,11 @@
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/063WAT23Central",
       "description": "Tidal Thames riverside from the Thames Barrier to Putney Bridge",
-      "message": "High tides this afternoon may lead to flooding. \nFlooding is possible from 14:45 PM to 16:45 PM on Sunday 27th December. \nThe forecast high tide at London Bridge is 4.60 mAOD at 15:45 PM on 27/12/2026.\n\nWe believe there is a possibility of flooding for Custom House (EC3R), Narrow Street (E14), Mayflower and Angel pubs (SE16), Royal Naval College riverfront, the Almshouse Slipway at Crane Street (SE10), Bankside by the Tate Modern (SE1), and Three Mill Island (E3). Flooding of properties is not expected.\n\nAstronomical tide levels are peaking today. The river flow at Teddington Weir is 32 cubic metres per second and is steady. We anticipate the flows to remain steady for the next few days. \nWe are closely monitoring the situation . \nAvoid low lying roads near rivers, which may be flooded.   \nThis message will be updated by 6:30PM on Sunday 27 December or as the situation changes.\n\n",
+      "message": "River levels are expected to be high as a result of spring tides.\n\nThe next high tide at London Bridge at 04:30 AM on 28/12/2026, may result in brief low-level flooding of riverside roads and open spaces.\n\nAstronomical tide levels are falling. The river flow at Teddington Weir is 32 cubic metres per second and is steady. We anticipate the flows to remain steady for the next few days.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-27T09:27:07",
-      "updated": "2026-12-27T09:27:00",
+      "raised": "2026-12-27T18:16:36",
+      "updated": "2026-12-27T18:16:00",
       "area": "063WAT23Central",
       "county": "City of London, Greater London, Greenwich, Hammersmith and Fulham, Kensington and Chelsea, Lambeth, Lewisham, Newham, Southwark, Tower Hamlets, Wandsworth, Westminster",
       "river_or_sea": "River Thames"
@@ -148,11 +76,11 @@
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/063WAT23West",
       "description": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
-      "message": "High tides this afternoon may lead to flooding. \nFlooding is possible from 16:00 PM to 18:00 PM on Sunday 27th December. \nThe forecast high tide at Richmond is 4.89 mAOD at 17:00 PM on 27/12/2026.\n\nWe believe there is a possibility of flooding for Putney Embankment (SW15), Chiswick Mall and Strand on the Green (W4), Thames Bank at Mortlake (SW14), Ranelagh Drive (TW1), Friars Lane and Water Lane (TW9), Riverside and The Embankment at Twickenham, and the Towpath below Teddington Lock. Flooding of properties is not expected.\n\nAstronomical tide levels are peaking today. The river flow at Teddington Weir is 32 cubic metres per second and is steady. We anticipate the flows to remain steady for the next few days. \nWe are closely monitoring the situation . \nAvoid low lying roads near rivers, which may be flooded.   \nThis message will be updated by 6:30PM on Sunday 27 December or as the situation changes.\n\n",
+      "message": "River levels are expected to be high as a result of spring tides.\n\nThe next high tide at Richmond at 05:30 AM on 28/12/2026, may result in brief low-level flooding of riverside roads and open spaces.\n\nAstronomical tide levels are falling. The river flow at Teddington Weir is 32 cubic metres per second and is steady. We anticipate the flows to remain steady for the next few days.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-27T09:15:31",
-      "updated": "2026-12-27T09:15:00",
+      "raised": "2026-12-27T18:21:18",
+      "updated": "2026-12-27T18:21:00",
       "area": "063WAT23West",
       "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
       "river_or_sea": "River Thames"
@@ -160,11 +88,11 @@
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAC1ShepSwale",
       "description": "Isle of Sheppey and coast from Kemsley to Seasalter",
-      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 14:15 to 15:15 on 27 December 2026. \nLocations most affected will be coastal roads and footpaths, especially around Front Brents, Faversham.  The tide of Monday afternoon is also currently expected to exceed Flood Alert levels. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Sunday 27 December or as the situation changes.\n",
+      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 15:00 to 16:00 on 28 December 2026. \nLocations most affected will be coastal roads and footpaths, especially around Front Brents, Faversham. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Monday 28 December or as the situation changes.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-26T17:09:34",
-      "updated": "2026-12-26T17:09:00",
+      "raised": "2026-12-27T16:46:26",
+      "updated": "2026-12-27T16:46:00",
       "area": "064WAC1ShepSwale",
       "county": "Kent",
       "river_or_sea": "English Channel, The Swale"
@@ -172,11 +100,11 @@
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAC1WhitMar",
       "description": "Coast from Whitstable to Margate",
-      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 14:15 to 15:15 on 27 December 2026. \nLocations most affected will be coastal roads and footpaths, particularly in Seasalter. The tide of Monday afternoon is also currently expected to exceed Flood Alert levels. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Sunday 27 December or as the situation changes.\n",
+      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 15:00 to 16:00 on 28 December 2026. \nLocations most affected will be coastal roads and footpaths, particularly in Seasalter. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Monday 28 December or as the situation changes.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-26T17:09:04",
-      "updated": "2026-12-26T17:09:00",
+      "raised": "2026-12-27T16:45:02",
+      "updated": "2026-12-27T16:45:00",
       "area": "064WAC1WhitMar",
       "county": "Kent",
       "river_or_sea": "North Sea"
@@ -184,11 +112,11 @@
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAT1MedEst",
       "description": "Tidal Medway, Medway estuary and Isle of Grain",
-      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 14:15 to 15:15 on 27 December 2026. \nLocations most affected will be coastal roads and footpaths, especially around Canal Road, Strood and in Upnor. The tide of Monday afternoon is also currently expected to exceed Flood Alert levels. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Sunday 27 December or as the situation changes.\n",
+      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 15:00 to 16:00 on 28 December 2026. \nLocations most affected will be coastal roads and footpaths, especially around Canal Road, Strood and in Upnor. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Monday 28 December or as the situation changes.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-26T17:08:22",
-      "updated": "2026-12-26T17:08:00",
+      "raised": "2026-12-27T16:48:26",
+      "updated": "2026-12-27T16:48:00",
       "area": "064WAT1MedEst",
       "county": "Kent, Medway",
       "river_or_sea": "River Medway"
@@ -196,11 +124,11 @@
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAT1ThamesEst",
       "description": "Coast from Dartford to Allhallows",
-      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 14:15 to 15:15 on 27 December 2026. \nLocations most affected will be coastal roads and footpaths, especially around the Promenade in Gravesend. The tide of Monday afternoon is also currently expected to exceed Flood Alert levels. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Sunday 27 December or as the situation changes.\n",
+      "message": "High tides tomorrow afternoon may lead to flooding. \nFlooding is possible from 15:00 to 16:00 on 28 December 2026. \nLocations most affected will be coastal roads and footpaths, especially around the Promenade in Gravesend. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 5:00PM on Monday 28 December or as the situation changes.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-26T17:07:18",
-      "updated": "2026-12-26T17:07:00",
+      "raised": "2026-12-27T16:47:49",
+      "updated": "2026-12-27T16:47:00",
       "area": "064WAT1ThamesEst",
       "county": "Bexley, Greater London, Kent, Medway",
       "river_or_sea": "River Thames"
