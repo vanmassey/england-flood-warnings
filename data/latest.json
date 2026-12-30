@@ -2,112 +2,28 @@
   "source": "https://environment.data.gov.uk/flood-monitoring/id/floods",
   "warnings": [
     {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011FWFNC31C",
-      "description": "Dragley Beck at Ulverston from Dragley Beck Bridge on Well Lane downstream to South Ulverston",
-      "message": "High river levels are expected to cause flooding today. \nFlooding is expected on Tuesday 29 December . \nLocations most affected will be low lying areas and property close to Dragley and Lund Becks at Rydal Road, Watery Lane, Fitz Bridge, Morecambe Road, Rope Walk and parts of South Ulverston at Low Mill Bridge, South View Farm and Outcast. \nWe are closely monitoring the situation . \nActivate any flood protection products you may have.   \nThis message will be updated by 10:00AM on Wednesday 30 December or as the situation changes. \n",
-      "severity": "Flood warning",
-      "severity_level": 2,
-      "raised": "2026-12-29T18:07:55",
-      "updated": "2026-12-29T18:07:00",
-      "area": "011FWFNC31C",
-      "county": "Westmorland and Furness",
-      "river_or_sea": "Dragley Beck"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFDU",
-      "description": "Rivers Duddon, Crake and Mill Beck",
-      "message": "High river levels today may lead to flooding.\nFlooding is possible on Tuesday 29 December .\nLocations most affected will be low lying land and roads near Rivers Duddon, Crake, Mill Beck and other watercourses from Coniston to Barrow-in-Furness including low lying areas around Ulpha, Duddon Bridge, Broughton in Furness, Kirkby-in-Furness, Dalton in Furness and Ulverston. Further rainfall is forecast overnight.\nWe are closely monitoring the situation .\nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 10:00AM on Wednesday 30 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-29T17:35:14",
-      "updated": "2026-12-29T17:35:00",
-      "area": "011WAFDU",
-      "county": "Cumberland, Westmorland and Furness",
-      "river_or_sea": "River Duddon, River Crake, Mill Beck"
-    },
-    {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFDW",
       "description": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
-      "message": "Following recent rainfall, Derwent Water and river levels continue to remain high. Flooding to low lying land, roads and footpaths remains a risk. Whilst river levels have started to recede, Derwent Water remains high and will do so throughout today 29th December 2026 into tomorrow 30th December 2026.\n\nLocations affected include the Upper Derwent from Seathwaite to Derwent Water.\n\nWe are closely monitoring the situation .\n\nTake care and avoid walking, cycling or driving through flood water.\n\nThis message will be updated by 10:00AM on Wednesday 30th December or as the situation changes.\n",
+      "message": "Derwent Water and river levels continue to remain high following recent rainfall. Flooding to low lying land, roads and footpaths remains a risk. Whilst river levels have started to recede, Derwent Water remains high and will do so throughout today 30th December 2026 into tomorrow 31st December 2026.\n\nLocations affected include the Upper Derwent from Seathwaite to Derwent Water.\n\nWe are closely monitoring the situation .\n\nTake care and avoid walking, cycling or driving through flood water.\n\nThis message will be updated by 10:00AM on Thursday 31st December or as the situation changes.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-29T08:52:04",
-      "updated": "2026-12-29T08:52:00",
+      "raised": "2026-12-30T08:44:16",
+      "updated": "2026-12-30T08:44:00",
       "area": "011WAFDW",
       "county": "Cumberland",
       "river_or_sea": "Derwent, Stonethwaite Beck"
     },
     {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/052WATCSTHUN",
-      "description": "Hunstanton coast in Norfolk",
-      "message": "High tides, strong winds and large waves this evening may lead to flooding. \nFlooding is possible Flooding is possible from 19:15pm on Monday 28 December. \nLocations most affected will be low lying land and roads on the coast, with spray being seen on the seafront paths. Flood gates in the area have been closed by the Local Authority which will make access difficult. Please take notice of the Flood Sign at the top of South Beach Road. The detailed forecast is for a peak level at King’s Lynn of 3.96mAODN at 21:15pm, on Monday 28 December, which is 0.27m above tide tables, Wind Force 5, South Westerly. These tidal conditions are expected to continue until Wednesday 30 December. \nWe are closely monitoring the situation . \nExposed coastal areas may be hazardous due to strong winds and large waves.   \nThis message will be updated by 10:30AM on Wednesday 30 December or as the situation changes.\n\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-28T10:59:22",
-      "updated": "2026-12-28T10:59:00",
-      "area": "052WATCSTHUN",
-      "county": "Norfolk",
-      "river_or_sea": "North Sea"
-    },
-    {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/054WATBT1",
       "description": "The tidal Rivers Bure, Ant and Thurne",
-      "message": "Tide locking where high tides restrict normal drainage of the river out to sea, today, may lead to flooding. \nFlooding is possible today, Tuesday 29 December, and for the next few days.\nWe expect to see high water levels around Potter Heigham, Wroxham boat yards and Ferry Road in Horning. Levels can take several hours to peak.\nWe are closely monitoring the situation.\nTake care and avoid walking, cycling or driving through flood water.\nThis message will be updated by 10am, Wednesday 30 December or as the situation changes.\n",
+      "message": "Tide locking where high tides restrict normal drainage of the river out to sea, today may lead to flooding. \nFlooding is possible today, Wednesday 30 December, and for the next few days. \nWe expect to see high water levels around Potter Heigham, Wroxham boat yards and Ferry Road in Horning. Levels can take several hours to peak. \nWe are closely monitoring the situation.  \nTake care and avoid walking, cycling or driving through flood water. \nThis message will be updated by 10am Thursday 31 December or as the situation changes.\n",
       "severity": "Flood alert",
       "severity_level": 3,
-      "raised": "2026-12-29T08:49:43",
-      "updated": "2026-12-29T08:49:00",
+      "raised": "2026-12-30T07:52:24",
+      "updated": "2026-12-30T07:52:00",
       "area": "054WATBT1",
       "county": "Norfolk",
       "river_or_sea": "Bure, Ant, Thurne"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/122WAF939",
-      "description": "Upper River Ure",
-      "message": "High river levels throughout the evening may lead to flooding. Flooding is possible on Tuesday 29 December . Locations most affected will be the River Ure and tributaries from its source downstream to Kilgram We are closely monitoring the situation . Take care and avoid walking, cycling or driving through flood water. This message will be updated by 10:30AM on Wednesday 30 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-29T22:36:36",
-      "updated": "2026-12-29T22:36:00",
-      "area": "122WAF939",
-      "county": "North Yorkshire",
-      "river_or_sea": "River Ure"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/122WAF942",
-      "description": "Upper River Wharfe",
-      "message": "High river levels throughout the evening may lead to flooding. Flooding is possible on Tuesday 29 December . Locations most affected will be low lying agricultural land and possibly minor roads in the valley floor, including Buckden, Bolton Abbey and Ilkley We are closely monitoring the situation . Take care and avoid walking, cycling or driving through flood water. This message will be updated by 10:30AM on Wednesday 30 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-29T22:40:39",
-      "updated": "2026-12-29T22:40:00",
-      "area": "122WAF942",
-      "county": "Bradford, Leeds, North Yorkshire",
-      "river_or_sea": "River Wharfe"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/122WAF943",
-      "description": "Lower River Wharfe",
-      "message": "Forecast rising river levels overnight may lead to flooding. Flooding is possible on Wednesday 30 December . Locations most affected will be low lying land and roads near the Lower River Wharfe and tributaries from Otley to upstream of Ulleskelf We are closely monitoring the situation . Take care and avoid walking, cycling or driving through flood water. This message will be updated by 10:30AM on Wednesday 30 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-29T22:40:01",
-      "updated": "2026-12-29T22:40:00",
-      "area": "122WAF943",
-      "county": "Leeds, North Yorkshire",
-      "river_or_sea": "River Wharfe, Kel Beck, Town Beck, Collingham Beck, Fir Green Beck, Bramham Beck"
-    },
-    {
-      "id": "http://environment.data.gov.uk/flood-monitoring/id/floods/122WAF980",
-      "description": "River Seven catchment",
-      "message": "Rising river levels throughout the evening may lead to flooding. Flooding is possible on Wednesday 30 December . Locations most affected will be Land around the River Seven and it's tributaries including Northdale Beck, Hartoft Beck, Ings Beck, Lastingham Beck, Sutherland Beck, Cropton Beck, Catter Beck, including properties in Sinnington and to the East of Normanby We are monitoring rainfall and river levels . Take care and avoid walking, cycling or driving through flood water. This message will be updated by 10:30AM on Wednesday 30 December or as the situation changes.\n",
-      "severity": "Flood alert",
-      "severity_level": 3,
-      "raised": "2026-12-29T22:41:42",
-      "updated": "2026-12-29T22:41:00",
-      "area": "122WAF980",
-      "county": "North Yorkshire",
-      "river_or_sea": "River Seven"
     }
   ]
 }
